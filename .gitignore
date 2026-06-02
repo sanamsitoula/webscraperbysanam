@@ -1,0 +1,35 @@
+# Secrets — never commit
+.env
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Scraped data and generated knowledge (regenerated at runtime)
+raw/*.html
+raw/*.json
+indexes/*.db
+indexes/*.db-wal
+indexes/*.db-shm
+logs/*.jsonl
+contradictions/*.md
+wiki/*.md
+
+# Keep the empty folders tracked
+!raw/.gitkeep
+!wiki/.gitkeep
+!indexes/.gitkeep
+!logs/.gitkeep
+!contradictions/.gitkeep
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
